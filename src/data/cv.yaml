@@ -37,7 +37,7 @@ experience:
     people: { label: Advisors, names: [{ name: David Kim, url: "https://davidkim.de/" }, { name: Mar Gonzalez-Franco, url: "https://margonzalezfranco.github.io/" }] }
     place: Zurich, Switzerland
     dates: "Oct 2023 - Mar 2024"
-  - role: Visiting Postdoctoral Researcher
+  - role: Visiting Researcher
     org: TU Delft
     logo: /images/logos/TUDelft_logo.png
     units:
