@@ -48,6 +48,15 @@ talks:
   - "University of Chicago, Human-Computer Integration Lab (Sep ’19)"
 
 moments:
+  # Newest first. Recent photos come from my LinkedIn posts.
+  - { src: /images/moments/scf2026-opening-tokyo.jpg, caption: "Opening the 11th ACM Symposium on Computational Fabrication (SCF), the first held in Asia, as General Co-Chair (Tokyo, 2026)" }
+  - { src: /images/moments/scf2026-mackenzie-leake.jpg, caption: "With Mackenzie Leake (Adobe Research) at SCF 2026 at the University of Tokyo (Tokyo, 2026)" }
+  - { src: /images/moments/sigchi-futures-summit-2026.jpg, caption: "Representing ACM SCF at the ACM SIGCHI Futures Summit (2026)" }
+  - { src: /images/moments/adobe-sneaks-2026-stage.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
+  - { src: /images/moments/adobe-sneaks-2026-best-sneak.jpg, caption: "With Shantanu Narayen and Anil Chakravarthy after Project Face Off won the Best Sneak Award at Adobe Summit 2026 (Las Vegas)" }
+  - { src: /images/moments/ux-schweiz-basel-2026.jpg, caption: "Talk on grounded ubiquitous intelligence at the UX Schweiz meetup (Basel, 2026)" }
+  - { src: /images/moments/boston-university-guest-lecture-2025.jpg, caption: "Guest lecture in CS 599: AI Agents and Human-AI Interaction at Boston University (2025)" }
+  - { src: /images/moments/forum-epfl-2025.jpg, caption: "Representing Adobe at Forum EPFL, Europe's largest student recruitment fair (Lausanne, 2025)" }
   - { src: /images/moments/brunch-sidpac-rafael-reif-mit-president.jpg, caption: "MIT President L. Rafael Reif and Sr. Associate Dean Blanche Staton help Sidney-Pacific officers prepare Sunday brunch (Cambridge, MA, 2019)" }
   - { src: /images/moments/mit-csail-hcie-brunch.jpg, caption: "MIT CSAIL HCI Engineering group brunch" }
   - { src: /images/moments/uist-2018-berlin-student-volunteers-sv.jpg, caption: "UIST 2018 student volunteers (Berlin)" }
