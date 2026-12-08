@@ -15,7 +15,7 @@ venue: 2026 ACM Designing Interactive Systems Conference (DIS) Interactivity Dem
 venueShort: DIS '26 Demo
 venueUrl: https://dis.acm.org/2026/
 year: 2026
-order: 3.8
+order: 3.5
 tags:
 - xr
 - fabrication
