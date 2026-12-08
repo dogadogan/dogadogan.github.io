@@ -190,6 +190,14 @@ const list = {
       <ul class="bullets">
         {activities.talks.map((t: string) => <li set:html={md(t)} />)}
       </ul>
+      {activities.stageTalks?.length > 0 && (
+        <>
+          <h3 class="section-label mono talks-sub">Stage and recruiting presentations</h3>
+          <ul class="bullets">
+            {activities.stageTalks.map((t: string) => <li set:html={md(t)} />)}
+          </ul>
+        </>
+      )}
     </div>
   </section>
 

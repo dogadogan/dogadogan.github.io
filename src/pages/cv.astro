@@ -165,6 +165,14 @@ const contactLinks = profile.links.filter((l: any) => ['Google Scholar', 'Linked
       <ul class="plain">
         {activities.talks.map((t: string) => <li set:html={md(t)} />)}
       </ul>
+      {activities.stageTalks?.length > 0 && (
+        <>
+          <p class="group">Stage and recruiting presentations</p>
+          <ul class="plain">
+            {activities.stageTalks.map((t: string) => <li set:html={md(t)} />)}
+          </ul>
+        </>
+      )}
 
       <h2>Selected press</h2>
       <ul class="plain">

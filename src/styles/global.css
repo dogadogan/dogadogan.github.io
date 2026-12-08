@@ -89,6 +89,7 @@ html.js .topbar.show-name ~ main .hero-name { opacity: 0.25; }
   letter-spacing: -0.02em;
   margin: 0 0 1.25rem;
 }
+.talks-sub { margin-top: 1.5rem; }
 .section-note { margin: -0.75rem 0 1rem; font-size: 0.85rem; color: var(--ink-3); }
 .section-label {
   text-transform: uppercase;

@@ -36,16 +36,33 @@ service:
       - "[ACM UIST 2017](https://uist.acm.org/uist2017/), Quebec City, Canada"
       - "[TechCrunch Sessions: Robotics 2017](https://techcrunch.com/event-info/sessions-robotics/), Boston, MA"
 
-talksNote: This list is not up to date.
 talks:
+  # Newest first.
+  - "TU Delft, Computer Graphics and Visualization (CGV) group, Netherlands (Nov ’26)"
+  - "ETH Zurich, Architecture and Human Augmentation group, hosted by Prof. Daniela Mitterberger (Nov ’26)"
+  - "FHNW, Computer Science department, hosted by Prof. Arzu Çöltekin (Aug ’26)"
+  - "UX Basel Meetup at HGK Basel, “Exploring HCI/UX Projects through Academic and Industry Perspectives” ([Apr ’26](https://www.meetup.com/ux-basel-meetups/events/313748577/))"
+  - "AlpCHI 2026, “Crossing Lenses” session, Ascona (Mar ’26)"
+  - "Epitech Summit 2026, Mulhouse, France (Jan ’26)"
+  - "University of St. Gallen (HSG), Computer Science Insight (CSI) talk (Nov ’25)"
+  - "Boston University, guest lecture in Prof. Chang Xiao’s CS 599 X1: AI Agents and Human-AI Interaction (Sep ’25)"
+  - "Karlsruhe Institute of Technology (KIT), industry talk (Jul ’25)"
+  - "Koç University, AI seminar at the KUIS AI Center (Jan ’25)"
+  - "University of St. Gallen (HSG), guest lecture (Oct ’24)"
   - "MIT Sloan, Machine Intelligence for Manufacturing and Operations (MIMO) Research Forum (Dec ’22)"
   - "University of Maryland HCIL BBL Speaker Series ([Oct ’22](https://www.youtube.com/watch?v=bynE85uCaFo))"
-  - "Samsung America Research, Mountain View (Jul ’22)"
   - "UC San Diego Design Lab (Aug ’22)"
+  - "Samsung Research America, Mountain View (Jul ’22)"
   - "Stanford University HCI Lunch Seminar (Jun ’22)"
-  - "University College London, Virtual Graphics and Computer Graphics Seminar Series (Feb ’22)"
   - "MIT Open Learning, MIT Horizon Talks (Mar ’22)"
+  - "University College London, Virtual Graphics and Computer Graphics Seminar Series (Feb ’22)"
   - "University of Chicago, Human-Computer Integration Lab (Sep ’19)"
+
+stageTalks:
+  # Stage and recruiting presentations. Newest first.
+  - "ETH Zurich “Create the Future” event, presenting Project Face Off as an example of innovation at Adobe (Oct ’26)"
+  - "Adobe Summit Sneaks main stage, Las Vegas: Project Face Off, winner of the Best Sneak Award (Mar ’26)"
+  - "Forum EPFL recruiting fair, Adobe presentation and live demos, Lausanne (Oct ’25)"
 
 moments:
   # Newest first. File names start with YYYY-MM so the folder sorts by date.
@@ -55,9 +72,9 @@ moments:
   - { src: /images/moments/2026-12-scf-with-mackenzie-leake.jpg, caption: "With Mackenzie Leake (Adobe Research) at SCF at the University of Tokyo (Tokyo, 2026)" }
   - { src: /images/moments/2026-11-sigchi-futures-summit.jpg, caption: "Representing ACM SCF at the ACM SIGCHI Futures Summit (2026)" }
   - { src: /images/moments/2026-05-birthday-san-jose.jpg, caption: "Celebrating my 31st birthday with Adobe Research colleagues (San Jose, CA, May 2026)" }
-  - { src: /images/moments/2026-04-adobe-sneaks-demo.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
-  - { src: /images/moments/2026-04-adobe-sneaks-best-sneak-award.jpg, caption: "With Shantanu Narayen and Anil Chakravarthy after Project Face Off won the Best Sneak Award at Adobe Summit 2026 (Las Vegas)" }
-  - { src: /images/moments/2026-04-ux-schweiz-basel.jpg, caption: "Talk on grounded ubiquitous intelligence at the UX Schweiz meetup (Basel, 2026)" }
+  - { src: /images/moments/2026-04-ux-basel-meetup.jpg, caption: "Talk on HCI/UX projects through academic and industry perspectives at the UX Basel Meetup, HGK Basel (Basel, 2026)" }
+  - { src: /images/moments/2026-03-adobe-sneaks-demo.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
+  - { src: /images/moments/2026-03-adobe-sneaks-best-sneak-award.jpg, caption: "With Shantanu Narayen and Anil Chakravarthy after Project Face Off won the Best Sneak Award at Adobe Summit 2026 (Las Vegas)" }
   - { src: /images/moments/2026-03-alpchi-ascona.jpg, caption: "Presenting at the AlpCHI conference, sponsored by Adobe (Ascona, 2026)" }
   # 2025
   - { src: /images/moments/2025-11-hsg-csi-talk-st-gallen.jpg, caption: "Computer Science Insight (CSI) talk at the University of St. Gallen (HSG) (St. Gallen, 2025)" }
@@ -80,7 +97,7 @@ moments:
   - { src: /images/moments/2020-02-mit-european-club-organizers.jpg, caption: "With fellow MIT European Club organizers (Cambridge, MA, 2020)" }
   # 2016-2019
   - { src: /images/moments/2019-10-uist-sv-cochairs.jpg, caption: "Student Volunteer Co-Chair at ACM UIST with Robert Kovacs (New Orleans, 2019)" }
-  - { src: /images/moments/2019-09-uchicago-talk.jpg, caption: "Giving a talk at Pedro Lopes's Human-Computer Integration Lab at the University of Chicago (Chicago, 2019)" }
+  - { src: /images/moments/2019-09-uchicago-talk.jpg, caption: "Giving a talk at Pedro Lopes's Human-Computer Integration Lab at the University of Chicago (2019)" }
   - { src: /images/moments/2019-07-sidpac-brunch-rafael-reif.jpg, caption: "MIT President L. Rafael Reif and Sr. Associate Dean Blanche Staton help Sidney-Pacific officers prepare Sunday brunch (Cambridge, MA, 2019)" }
   - { src: /images/moments/2019-06-sidpac-where-research-went-wrong.jpg, caption: "Presenting “Where Research Went Wrong” at the Sidney-Pacific graduate residence (Cambridge, MA, 2019)" }
   - { src: /images/moments/2019-05-chi-foldtronics-birthday.jpg, caption: "A birthday surprise at our FoldTronics demo booth at ACM CHI (Glasgow, 2019)" }
@@ -99,10 +116,10 @@ moments:
   - { src: /images/moments/2016-02-bogazici-ieee-student-branch-board.jpg, caption: "With fellow board members of the Boğaziçi University IEEE Student Branch (Istanbul, 2016)" }
   # 2013-2015
   - { src: /images/moments/2015-07-ustzem-web-design-gifted-children.jpg, caption: "Teaching web design to gifted children at ÜSTZEM, Özyeğin University (Istanbul, 2015)" }
-  - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's İcat Çıkar competition, awarded at the TEB Akıl Fikir Buluşması (Istanbul, 2015)" }
+  - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's İcat Çıkar competition with my friends Defne Ege Ozan and Ecem Alantug, awarded at the TEB Akıl Fikir Buluşması (Istanbul, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-bill-clinton.jpg, caption: "With Bill Clinton at the Clinton Global Initiative University (Miami, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-hurriyet.jpg, caption: "Our BOUNav project at the Clinton Global Initiative University, featured in Hürriyet (2015)", position: "50% 0%" }
-  - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk with the top scorers of Turkey's university entrance exam (LYS) (Istanbul, 2014)" }
+  - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with my friend Ozgur Can Eren (Istanbul, 2014)" }
   # 2014-07-cnn-turk-studio.jpg is kept in the folder on purpose but not shown.
   - { src: /images/moments/2014-05-kisa-kes-short-film-third-place.jpg, caption: "Third place in the Kısa Kes short film competition at Bahçeşehir University (Istanbul, 2014)" }
   - { src: /images/moments/2013-06-tsa-webmaster-first-place-orlando.jpg, caption: "First place in Webmaster at the National TSA Conference (Orlando, 2013)" }
