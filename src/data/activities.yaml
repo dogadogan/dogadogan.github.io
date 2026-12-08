@@ -51,8 +51,8 @@ moments:
   # Newest first. Recent photos come from my LinkedIn posts and my own photos.
   # 2026
   - { src: /images/moments/scf2026-opening-tokyo.jpg, caption: "Opening the 11th ACM Symposium on Computational Fabrication (SCF), the first held in Asia, as General Co-Chair (Tokyo, 2026)" }
-  - { src: /images/moments/scf2026-chairs-stage.jpg, caption: "With my SCF 2026 General Co-Chairs Koya Narumi and Yuki Koyama, and Takeo Igarashi, our local and super chair (Tokyo, 2026)" }
-  - { src: /images/moments/scf2026-mackenzie-leake.jpg, caption: "With Mackenzie Leake (Adobe Research) at SCF 2026 at the University of Tokyo (Tokyo, 2026)" }
+  - { src: /images/moments/scf2026-chairs-stage.jpg, caption: "With my SCF General Co-Chairs Koya Narumi and Yuki Koyama, and Takeo Igarashi, our local and super chair (Tokyo, 2026)" }
+  - { src: /images/moments/scf2026-mackenzie-leake.jpg, caption: "With Mackenzie Leake (Adobe Research) at SCF at the University of Tokyo (Tokyo, 2026)" }
   - { src: /images/moments/sigchi-futures-summit-2026.jpg, caption: "Representing ACM SCF at the ACM SIGCHI Futures Summit (2026)" }
   - { src: /images/moments/birthday-adobe-research-san-jose.jpg, caption: "Celebrating my 31st birthday with Adobe Research colleagues (San Jose, CA, May 2026)" }
   - { src: /images/moments/adobe-sneaks-2026-stage.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
@@ -63,36 +63,36 @@ moments:
   - { src: /images/moments/hsg-csi-talk-st-gallen-2025.jpg, caption: "Computer Science Insight (CSI) talk at the University of St. Gallen (HSG) (St. Gallen, 2025)" }
   - { src: /images/moments/forum-epfl-2025.jpg, caption: "Representing Adobe at Forum EPFL, Europe's largest student recruitment fair (Lausanne, 2025)" }
   - { src: /images/moments/boston-university-guest-lecture-2025.jpg, caption: "Guest lecture in CS 599: AI Agents and Human-AI Interaction at Boston University (2025)" }
-  - { src: /images/moments/chi2025-imprinto-team.jpg, caption: "With our Imprinto co-authors Raul Garcia-Martin, Martin Feick and Chang Xiao at ACM CHI 2025 (Yokohama, 2025)" }
-  - { src: /images/moments/chi2025-adobe-party-yokohama.jpg, caption: "Adobe party at ACM CHI 2025 with Adobe colleagues and interns (Yokohama, 2025)" }
-  - { src: /images/moments/chi2025-turkish-hci-community.jpg, caption: "The Turkish HCI community at ACM CHI 2025 (Yokohama, 2025)" }
+  - { src: /images/moments/chi2025-imprinto-team.jpg, caption: "With our Imprinto co-authors Raul Garcia-Martin, Martin Feick and Chang Xiao at ACM CHI (Yokohama, 2025)" }
+  - { src: /images/moments/chi2025-adobe-party-yokohama.jpg, caption: "Adobe party at ACM CHI with Adobe colleagues and interns (Yokohama, 2025)" }
+  - { src: /images/moments/chi2025-turkish-hci-community.jpg, caption: "The Turkish HCI community at ACM CHI (Yokohama, 2025)" }
   # 2020-2023
   - { src: /images/moments/xr-summer-school-copenhagen-2023.jpg, caption: "Presenting at the XR Symposium & Summer School at the University of Copenhagen (Copenhagen, 2023)" }
   - { src: /images/moments/ultimaker-visit-2023.jpg, caption: "With Zjenja Doubrovski, Mehmet Ozdemir and Jose Castro visiting Ultimaker's headquarters and factory (Netherlands, 2023)" }
   - { src: /images/moments/tu-delft-talk-2023.jpg, caption: "Giving a talk at TU Delft's Department of Sustainable Design Engineering, Faculty of Industrial Design Engineering (Delft, 2023)" }
-  - { src: /images/moments/chi2023-standarone.jpg, caption: "Presenting StandARone (late-breaking work) at ACM CHI 2023 (Hamburg, 2023)", position: "50% 25%" }
+  - { src: /images/moments/chi2023-standarone.jpg, caption: "Presenting StandARone (late-breaking work) at ACM CHI (Hamburg, 2023)", position: "50% 25%" }
   - { src: /images/moments/adobe-internship-mentor-2022.jpg, caption: "With my Adobe Research internship mentor Alexa Siu (San Jose, CA, 2022)" }
-  - { src: /images/moments/chi2022-fabricate-or-render-panel.jpg, caption: "Chairing the CHI 2022 panel “Fabricate It or Render It?” with Hrvoje Benko, Valkyrie Savage and Huaishu Peng on stage (New Orleans, 2022)" }
-  - { src: /images/moments/chi2022-infraredtags-demo.jpg, caption: "Demoing InfraredTags at ACM CHI 2022 (New Orleans, 2022)", position: "50% 20%" }
+  - { src: /images/moments/chi2022-fabricate-or-render-panel.jpg, caption: "Chairing the CHI panel “Fabricate It or Render It?” with Hrvoje Benko, Valkyrie Savage and Huaishu Peng on stage (New Orleans, 2022)" }
+  - { src: /images/moments/chi2022-infraredtags-demo.jpg, caption: "Demoing InfraredTags at ACM CHI (New Orleans, 2022)", position: "50% 20%" }
   - { src: /images/moments/infraredtags-mit-news-screens-2022.jpg, caption: "InfraredTags on MIT News, shown on screens in MIT's halls (Cambridge, MA, 2022)" }
   - { src: /images/moments/mit-masters-graduation-2020.jpg, caption: "Graduating with my master's degree from MIT (Cambridge, MA, 2020)" }
   - { src: /images/moments/mit-european-club-organizers-2020.jpg, caption: "With fellow MIT European Club organizers (Cambridge, MA, 2020)" }
   - { src: /images/moments/mit-hci-visit-days-2020.jpg, caption: "MIT HCI visit days (Cambridge, MA, 2020)" }
   # 2016-2019
-  - { src: /images/moments/uist2019-sv-cochairs.jpg, caption: "Student Volunteer Co-Chair at ACM UIST 2019 with Robert Kovacs (New Orleans, 2019)" }
+  - { src: /images/moments/uist2019-sv-cochairs.jpg, caption: "Student Volunteer Co-Chair at ACM UIST with Robert Kovacs (New Orleans, 2019)" }
   - { src: /images/moments/uchicago-talk-2019.jpg, caption: "Giving a talk at Pedro Lopes's Human-Computer Integration Lab at the University of Chicago (Chicago, 2019)" }
   - { src: /images/moments/brunch-sidpac-rafael-reif-mit-president.jpg, caption: "MIT President L. Rafael Reif and Sr. Associate Dean Blanche Staton help Sidney-Pacific officers prepare Sunday brunch (Cambridge, MA, 2019)" }
   - { src: /images/moments/sidpac-where-research-went-wrong-2019.jpg, caption: "Presenting “Where Research Went Wrong” at the Sidney-Pacific graduate residence (Cambridge, MA, 2019)" }
-  - { src: /images/moments/chi2019-foldtronics-birthday.jpg, caption: "A birthday surprise at our FoldTronics demo booth at ACM CHI 2019 (Glasgow, 2019)" }
-  - { src: /images/moments/uist-2018-berlin-student-volunteers-sv.jpg, caption: "UIST 2018 student volunteers (Berlin, 2018)" }
+  - { src: /images/moments/chi2019-foldtronics-birthday.jpg, caption: "A birthday surprise at our FoldTronics demo booth at ACM CHI (Glasgow, 2019)" }
+  - { src: /images/moments/uist-2018-berlin-student-volunteers-sv.jpg, caption: "UIST student volunteers (Berlin, 2018)" }
   - { src: /images/moments/hcie-lab-mates-2018.jpg, caption: "With my lab mates in the MIT CSAIL HCI Engineering Group (Cambridge, MA, 2018)" }
   - { src: /images/moments/mit-csail-hcie-brunch.jpg, caption: "MIT CSAIL HCI Engineering group brunch (2018)" }
   - { src: /images/moments/mit-grad-orientation-2018.jpg, caption: "New graduate student orientation at MIT (Cambridge, MA, 2018)" }
   - { src: /images/moments/bogazici-university-commencement-student-speaker.jpg, caption: "Student speaker at Boğaziçi University commencement (2018)" }
   - { src: /images/moments/bogazici-university-senior-design-project-award.jpg, caption: "Boğaziçi University senior design project award (2018)" }
-  - { src: /images/moments/UIST2017-SVs.jpg, caption: "UIST 2017 student volunteers (Quebec City, 2017)" }
+  - { src: /images/moments/UIST2017-SVs.jpg, caption: "UIST student volunteers (Quebec City, 2017)" }
   - { src: /images/moments/MIT-CSAIL.jpg, caption: "With MIT CSAIL HCI Engineering Lab members (2017)" }
-  - { src: /images/moments/Best-Medical-Robotics-Paper-Award.jpg, caption: "ICRA 2017 Best Medical Robotics Paper Award nomination (Singapore, 2017)" }
+  - { src: /images/moments/Best-Medical-Robotics-Paper-Award.jpg, caption: "ICRA Best Medical Robotics Paper Award nomination (Singapore, 2017)" }
   - { src: /images/moments/LEMUR.jpeg, caption: "UCLA LEMUR lab at the Southern California Robotics Symposium (2017)" }
   - { src: /images/moments/MPI-IS.jpg, caption: "Max Planck Institute for Intelligent Systems (Stuttgart, 2016)" }
   - { src: /images/moments/IEEE-Exemplary-SB.jpg, caption: "IEEE Exemplary Student Branch award (Regensburg, 2016)" }
