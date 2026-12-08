@@ -215,7 +215,7 @@ const list = {
       {activities.moments.map((m: any) => (
         <li>
           <figure>
-            <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" />
+            <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" style={m.position ? `object-position: ${m.position}` : undefined} />
             <figcaption>{m.caption}</figcaption>
           </figure>
         </li>
