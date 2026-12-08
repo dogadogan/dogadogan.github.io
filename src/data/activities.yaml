@@ -43,7 +43,7 @@ talks:
   - "ETH Zurich, Architecture and Human Augmentation group, hosted by Prof. Daniela Mitterberger (Nov ’26)"
   - "FHNW Brugg-Windisch, Computer Science department, hosted by Prof. Arzu Çöltekin (Aug ’26)"
   - "UX Basel Meetup at HGK Basel, “Exploring HCI/UX Projects through Academic and Industry Perspectives” ([Apr ’26](https://www.meetup.com/ux-basel-meetups/events/313748577/))"
-  - "AlpCHI 2026, “Crossing Lenses” session, Ascona (Mar ’26)"
+  - "AlpCHI 2026, keynote at the [“Crossing Lenses: Exploring HCI/UX Projects Through Academic and Industry Perspectives”](https://alpchi.org/programme/) workshop, Ascona ([Mar ’26](https://www.linkedin.com/feed/update/urn:li:activity:7432767253709824000/))"
   - "Epitech Summit 2026, Mulhouse, France (Jan ’26)"
   - "University of St. Gallen (HSG), Computer Science Insight (CSI) talk (Nov ’25)"
   - "Boston University, guest lecture in Prof. Chang Xiao’s CS 599 X1: AI Agents and Human-AI Interaction (Sep ’25)"
@@ -55,14 +55,14 @@ talks:
   - "UC San Diego Design Lab (Aug ’22)"
   - "Samsung Research America, Mountain View (Jul ’22)"
   - "Stanford University HCI Lunch Seminar (Jun ’22)"
-  - "MIT Open Learning, MIT Horizon Talks (Mar ’22)"
-  - "University College London, Virtual Graphics and Computer Graphics Seminar Series (Feb ’22)"
+  - "MIT Open Learning, MIT Horizon Talks ([Mar ’22](https://openlearning.mit.edu/events/infraredtags-invisible-3d-printed-access-augmented-reality))"
+  - "University College London, Virtual Graphics and Computer Graphics Seminar Series ([Feb ’22](https://complightlab.com/outreach/))"
   - "University of Chicago, Human-Computer Integration Lab (Sep ’19)"
 
 stageTalks:
   # Stage and recruiting presentations. Newest first.
   - "ETH Zurich “Create the Future” event, presenting Project Face Off as an example of innovation at Adobe (Oct ’26)"
-  - "Adobe Summit Sneaks main stage, Las Vegas: Project Face Off, winner of the Best Sneak Award (Mar ’26)"
+  - "Adobe Summit Sneaks main stage, Las Vegas: Project Face Off, winner of the Best Sneak Award ([Mar ’26](https://www.youtube.com/watch?v=0MA5ouSlqiY))"
   - "Forum EPFL recruiting fair, Adobe presentation and live demos, Lausanne (Oct ’25)"
 
 moments:
@@ -76,7 +76,7 @@ moments:
   - { src: /images/moments/2026-04-ux-basel-meetup.jpg, caption: "Talk on HCI/UX projects through academic and industry perspectives at the UX Basel Meetup, HGK Basel (Basel, 2026)" }
   - { src: /images/moments/2026-03-adobe-sneaks-demo.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
   - { src: /images/moments/2026-03-adobe-sneaks-best-sneak-award.jpg, caption: "With Shantanu Narayen and Anil Chakravarthy after Project Face Off won the Best Sneak Award at Adobe Summit 2026 (Las Vegas)" }
-  - { src: /images/moments/2026-03-alpchi-ascona.jpg, caption: "Presenting at the AlpCHI conference, sponsored by Adobe (Ascona, 2026)" }
+  - { src: /images/moments/2026-03-alpchi-ascona.jpg, caption: "Keynote at the “Crossing Lenses” workshop at the AlpCHI conference, sponsored by Adobe (Ascona, 2026)" }
   # 2025
   - { src: /images/moments/2025-11-hsg-csi-talk-st-gallen.jpg, caption: "Computer Science Insight (CSI) talk at the University of St. Gallen (HSG) (St. Gallen, 2025)" }
   - { src: /images/moments/2025-10-forum-epfl.jpg, caption: "Representing Adobe at Forum EPFL, Europe's largest student recruitment fair (Lausanne, 2025)" }
