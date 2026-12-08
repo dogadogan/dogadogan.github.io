@@ -51,20 +51,21 @@ moments:
   # Newest first. Recent photos come from my LinkedIn posts and my own photos.
   # 2026
   - { src: /images/moments/scf2026-opening-tokyo.jpg, caption: "Opening the 11th ACM Symposium on Computational Fabrication (SCF), the first held in Asia, as General Co-Chair (Tokyo, 2026)" }
-  - { src: /images/moments/scf2026-chairs-stage.jpg, caption: "With Yuki Koyama, Koya Narumi and Takeo Igarashi on the SCF 2026 stage at the University of Tokyo (Tokyo, 2026)" }
+  - { src: /images/moments/scf2026-chairs-stage.jpg, caption: "With my SCF 2026 General Co-Chairs Koya Narumi and Yuki Koyama, and Takeo Igarashi, our local and super chair (Tokyo, 2026)" }
   - { src: /images/moments/scf2026-mackenzie-leake.jpg, caption: "With Mackenzie Leake (Adobe Research) at SCF 2026 at the University of Tokyo (Tokyo, 2026)" }
   - { src: /images/moments/sigchi-futures-summit-2026.jpg, caption: "Representing ACM SCF at the ACM SIGCHI Futures Summit (2026)" }
+  - { src: /images/moments/birthday-adobe-research-san-jose.jpg, caption: "Celebrating my 31st birthday with Adobe Research colleagues (San Jose, CA, 2026)" }
   - { src: /images/moments/adobe-sneaks-2026-stage.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
   - { src: /images/moments/adobe-sneaks-2026-best-sneak.jpg, caption: "With Shantanu Narayen and Anil Chakravarthy after Project Face Off won the Best Sneak Award at Adobe Summit 2026 (Las Vegas)" }
   - { src: /images/moments/ux-schweiz-basel-2026.jpg, caption: "Talk on grounded ubiquitous intelligence at the UX Schweiz meetup (Basel, 2026)" }
-  - { src: /images/moments/ux-schweiz-basel-2026-talk.jpg, caption: "Speaking at the UX Schweiz meetup hosted at Adobe Basel (Basel, 2026)" }
+  - { src: /images/moments/alpchi-ascona.jpg, caption: "Presenting at the AlpCHI conference (Ascona, 2026)" }
   # 2025
-  - { src: /images/moments/ubiquitous-intelligence-talk-2025.jpg, caption: "Talk on Ubiquitous Intelligence: Context-Aware Interaction across Digital and Physical Worlds (2025)" }
+  - { src: /images/moments/hsg-csi-talk-st-gallen-2025.jpg, caption: "Computer Science Insight (CSI) talk at the University of St. Gallen (HSG) (St. Gallen, 2025)" }
   - { src: /images/moments/forum-epfl-2025.jpg, caption: "Representing Adobe at Forum EPFL, Europe's largest student recruitment fair (Lausanne, 2025)" }
   - { src: /images/moments/boston-university-guest-lecture-2025.jpg, caption: "Guest lecture in CS 599: AI Agents and Human-AI Interaction at Boston University (2025)" }
-  - { src: /images/moments/chi2025-imprinto-team.jpg, caption: "Presenting Imprinto at ACM CHI 2025 with Raul Garcia-Martin, Martin Feick and Chang Xiao (Yokohama, 2025)" }
-  - { src: /images/moments/chi2025-social-yokohama.jpg, caption: "With Chang Xiao, Daniel Campos Zamora and friends at ACM CHI 2025 (Yokohama, 2025)" }
-  - { src: /images/moments/chi2025-group-yokohama.jpg, caption: "Group photo at ACM CHI 2025 (Yokohama, 2025)" }
+  - { src: /images/moments/chi2025-imprinto-team.jpg, caption: "With our Imprinto co-authors Raul Garcia-Martin, Martin Feick and Chang Xiao at ACM CHI 2025 (Yokohama, 2025)" }
+  - { src: /images/moments/chi2025-adobe-party-yokohama.jpg, caption: "Adobe party at ACM CHI 2025 with Adobe colleagues and interns (Yokohama, 2025)" }
+  - { src: /images/moments/chi2025-turkish-hci-community.jpg, caption: "The Turkish HCI community at ACM CHI 2025 (Yokohama, 2025)" }
   # 2016-2019
   - { src: /images/moments/brunch-sidpac-rafael-reif-mit-president.jpg, caption: "MIT President L. Rafael Reif and Sr. Associate Dean Blanche Staton help Sidney-Pacific officers prepare Sunday brunch (Cambridge, MA, 2019)" }
   - { src: /images/moments/uist-2018-berlin-student-volunteers-sv.jpg, caption: "UIST 2018 student volunteers (Berlin, 2018)" }
