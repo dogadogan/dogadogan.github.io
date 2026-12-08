@@ -72,7 +72,7 @@ moments:
   - { src: /images/moments/tu-delft-talk-2023.jpg, caption: "Giving a talk at TU Delft's Department of Sustainable Design Engineering, Faculty of Industrial Design Engineering (Delft, 2023)" }
   - { src: /images/moments/chi2023-standarone.jpg, caption: "Presenting StandARone (late-breaking work) at ACM CHI 2023 (Hamburg, 2023)", position: "50% 25%" }
   - { src: /images/moments/chi2022-fabricate-or-render-panel.jpg, caption: "Chairing the CHI 2022 panel “Fabricate It or Render It?” with Hrvoje Benko, Valkyrie Savage and Huaishu Peng on stage (New Orleans, 2022)" }
-  - { src: /images/moments/chi2022-infraredtags-demo.jpg, caption: "Presenting InfraredTags at ACM CHI 2022 (New Orleans, 2022)", position: "50% 20%" }
+  - { src: /images/moments/chi2022-infraredtags-demo.jpg, caption: "Demoing InfraredTags at ACM CHI 2022 (New Orleans, 2022)", position: "50% 20%" }
   - { src: /images/moments/infraredtags-mit-news-screens-2022.jpg, caption: "InfraredTags on MIT News, shown on screens in MIT's halls (Cambridge, MA, 2022)" }
   - { src: /images/moments/mit-european-club-organizers-2020.jpg, caption: "With fellow MIT European Club organizers (Cambridge, MA, 2020)" }
   - { src: /images/moments/mit-hci-visit-days-2020.jpg, caption: "MIT HCI visit days (Cambridge, MA, 2020)" }
