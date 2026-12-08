@@ -36,6 +36,7 @@ service:
       - "[ACM UIST 2017](https://uist.acm.org/uist2017/), Quebec City, Canada"
       - "[TechCrunch Sessions: Robotics 2017](https://techcrunch.com/event-info/sessions-robotics/), Boston, MA"
 
+talksNote: This is not a complete list.
 talks:
   # Newest first.
   - "TU Delft, Computer Graphics and Visualization (CGV) group, Netherlands (Nov ’26)"
@@ -112,11 +113,11 @@ moments:
   - { src: /images/moments/2017-06-icra-best-medical-robotics-nomination.jpg, caption: "ICRA Best Medical Robotics Paper Award nomination (Singapore, 2017)" }
   - { src: /images/moments/2017-04-ucla-lemur-socal-robotics-symposium.jpg, caption: "UCLA LEMUR lab at the Southern California Robotics Symposium (2017)" }
   - { src: /images/moments/2016-07-mpi-is-stuttgart.jpg, caption: "Max Planck Institute for Intelligent Systems (Stuttgart, 2016)" }
-  - { src: /images/moments/2016-05-ieee-exemplary-student-branch-regensburg.jpg, caption: "IEEE Exemplary Student Branch award (Regensburg, 2016)" }
+  - { src: /images/moments/2016-05-ieee-exemplary-student-branch-regensburg.jpg, caption: "IEEE Exemplary Student Branch award, presented by IEEE President Barry L. Shoop (Regensburg, 2016)" }
   - { src: /images/moments/2016-02-bogazici-ieee-student-branch-board.jpg, caption: "With fellow board members of the Boğaziçi University IEEE Student Branch (Istanbul, 2016)" }
   # 2013-2015
   - { src: /images/moments/2015-07-ustzem-web-design-gifted-children.jpg, caption: "Teaching web design to gifted children at ÜSTZEM, Özyeğin University (Istanbul, 2015)" }
-  - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's İcat Çıkar competition with my friends Defne Ege Ozan and Ecem Alantug, awarded at the TEB Akıl Fikir Buluşması (Istanbul, 2015)" }
+  - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's annual “İcat Çıkar” innovation competition with my friends Defne Ege Ozan and Ecem Alantug (Istanbul, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-bill-clinton.jpg, caption: "With Bill Clinton at the Clinton Global Initiative University (Miami, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-hurriyet.jpg, caption: "Our BOUNav project at the Clinton Global Initiative University, featured in Hürriyet (2015)", position: "50% 0%" }
   - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with my friend Ozgur Can Eren (Istanbul, 2014)" }
