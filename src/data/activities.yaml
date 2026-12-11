@@ -42,7 +42,7 @@ talks:
   - "TU Delft, Computer Graphics and Visualization (CGV) group, Netherlands (Nov ’26)"
   - "ETH Zurich, Architecture and Human Augmentation group, hosted by Prof. Daniela Mitterberger (Nov ’26)"
   - "FHNW Brugg-Windisch, Computer Science department, hosted by Prof. Arzu Çöltekin (Aug ’26)"
-  - "UX Basel Meetup at HGK Basel, “Exploring HCI/UX Projects through Academic and Industry Perspectives” ([Apr ’26](https://www.meetup.com/ux-basel-meetups/events/313748577/))"
+  - "UX Switzerland Meetup, Basel, “Exploring HCI/UX Projects through Academic and Industry Perspectives” ([Apr ’26](https://www.meetup.com/ux-basel-meetups/events/313748577/))"
   - "AlpCHI 2026, keynote at the [“Crossing Lenses: Exploring HCI/UX Projects Through Academic and Industry Perspectives”](https://alpchi.org/programme/) workshop, Ascona ([Mar ’26](https://www.linkedin.com/feed/update/urn:li:activity:7432767253709824000/))"
   - "Epitech Summit 2026, Mulhouse, France ([Jan ’26](https://www.linkedin.com/posts/epitech-summit-2026-mulhouse-conf%C3%A9rences-ugcPost-7421871486778372096-Dkqs/))"
   - "University of St. Gallen (HSG), Computer Science Insight (CSI) talk (Nov ’25)"
@@ -69,33 +69,33 @@ moments:
   # Newest first. File names start with YYYY-MM so the folder sorts by date.
   # 2026
   - { src: /images/moments/2026-12-scf-opening-tokyo.jpg, caption: "Opening the 11th ACM Symposium on Computational Fabrication (SCF), the first held in Asia, as General Co-Chair (Tokyo, 2026)" }
-  - { src: /images/moments/2026-12-scf-chairs-stage.jpg, caption: "With my SCF General Co-Chairs Koya Narumi and Yuki Koyama, and Takeo Igarashi, our local and super chair (Tokyo, 2026)" }
-  - { src: /images/moments/2026-12-scf-with-mackenzie-leake.jpg, caption: "With Mackenzie Leake (Adobe Research) at SCF at the University of Tokyo (Tokyo, 2026)" }
+  - { src: /images/moments/2026-12-scf-chairs-stage.jpg, caption: "SCF General Co-Chairs Koya Narumi, Yuki Koyama and me, joined by Takeo Igarashi, our local and super chair (Tokyo, 2026)" }
+  - { src: /images/moments/2026-12-scf-with-mackenzie-leake.jpg, caption: "Catching up with Mackenzie Leake (Adobe Research) at SCF at the University of Tokyo (Tokyo, 2026)" }
   - { src: /images/moments/2026-11-sigchi-futures-summit.jpg, caption: "Representing ACM SCF at the ACM SIGCHI Futures Summit (2026)" }
   - { src: /images/moments/2026-05-birthday-san-jose.jpg, caption: "Celebrating my 31st birthday with Adobe Research colleagues (San Jose, CA, May 2026)" }
-  - { src: /images/moments/2026-04-ux-basel-meetup.jpg, caption: "Talk on HCI/UX projects through academic and industry perspectives at the UX Basel Meetup, HGK Basel (Basel, 2026)" }
+  - { src: /images/moments/2026-04-ux-basel-meetup.jpg, caption: "Talk on HCI/UX projects through academic and industry perspectives at the UX Switzerland Meetup (Basel, 2026)" }
   - { src: /images/moments/2026-03-adobe-sneaks-demo.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
-  - { src: /images/moments/2026-03-adobe-sneaks-best-sneak-award.jpg, caption: "With Shantanu Narayen and Anil Chakravarthy after Project Face Off won the Best Sneak Award at Adobe Summit 2026 (Las Vegas)" }
+  - { src: /images/moments/2026-03-adobe-sneaks-best-sneak-award.jpg, caption: "Celebrating Project Face Off's Best Sneak Award with Shantanu Narayen and Anil Chakravarthy at Adobe Summit 2026 (Las Vegas)" }
   - { src: /images/moments/2026-03-alpchi-ascona.jpg, caption: "Keynote at the “Crossing Lenses” workshop at the AlpCHI conference, sponsored by Adobe (Ascona, 2026)" }
   # 2025
   - { src: /images/moments/2025-11-hsg-csi-talk-st-gallen.jpg, caption: "Computer Science Insight (CSI) talk at the University of St. Gallen (HSG) (St. Gallen, 2025)" }
   - { src: /images/moments/2025-10-forum-epfl.jpg, caption: "Representing Adobe at Forum EPFL, Europe's largest student recruitment fair (Lausanne, 2025)" }
   - { src: /images/moments/2025-09-boston-university-guest-lecture.jpg, caption: "Guest lecture in CS 599: AI Agents and Human-AI Interaction at Boston University (2025)" }
-  - { src: /images/moments/2025-04-chi-imprinto-team.jpg, caption: "With our Imprinto co-authors Raul Garcia-Martin, Martin Feick and Chang Xiao at ACM CHI (Yokohama, 2025)" }
+  - { src: /images/moments/2025-04-chi-imprinto-team.jpg, caption: "The Imprinto team at ACM CHI: Raul Garcia-Martin, Martin Feick, Chang Xiao and me (Yokohama, 2025)" }
   - { src: /images/moments/2025-04-chi-adobe-party.jpg, caption: "Adobe party at ACM CHI with Adobe colleagues and interns (Yokohama, 2025)" }
   - { src: /images/moments/2025-04-chi-turkish-hci-community.jpg, caption: "The Turkish HCI community at ACM CHI (Yokohama, 2025)" }
   # 2020-2023
-  - { src: /images/moments/2023-06-ultimaker-visit.jpg, caption: "With Zjenja Doubrovski, Mehmet Ozdemir and Jose Castro visiting Ultimaker's headquarters and factory (Netherlands, 2023)" }
+  - { src: /images/moments/2023-06-ultimaker-visit.jpg, caption: "Visiting Ultimaker's headquarters and factory with Zjenja Doubrovski, Mehmet Ozdemir and Jose Castro (Netherlands, 2023)" }
   - { src: /images/moments/2023-06-tu-delft-talk.jpg, caption: "Giving a talk at TU Delft's Department of Sustainable Design Engineering, Faculty of Industrial Design Engineering (Delft, 2023)" }
   - { src: /images/moments/2023-05-xr-summer-school-copenhagen.jpg, caption: "Presenting at the XR Symposium & Summer School at the University of Copenhagen (Copenhagen, 2023)" }
   - { src: /images/moments/2023-04-chi-standarone.jpg, caption: "Presenting StandARone (late-breaking work) at ACM CHI (Hamburg, 2023)", position: "50% 25%" }
-  - { src: /images/moments/2022-08-adobe-internship-alexa-siu.jpg, caption: "With my Adobe Research internship mentor Alexa Siu (San Jose, CA, 2022)" }
+  - { src: /images/moments/2022-08-adobe-internship-alexa-siu.jpg, caption: "Alexa Siu, my Adobe Research internship mentor, and me (San Jose, CA, 2022)" }
   - { src: /images/moments/2022-05-chi-fabricate-or-render-panel.jpg, caption: "Chairing the CHI panel “Fabricate It or Render It?” with Hrvoje Benko, Valkyrie Savage and Huaishu Peng on stage (New Orleans, 2022)" }
   - { src: /images/moments/2022-05-chi-infraredtags-demo.jpg, caption: "Demoing InfraredTags at ACM CHI (New Orleans, 2022)", position: "50% 20%" }
   - { src: /images/moments/2022-02-infraredtags-mit-news-screens.jpg, caption: "InfraredTags on MIT News, shown on screens in MIT's halls (Cambridge, MA, 2022)" }
-  - { src: /images/moments/2020-05-mit-masters-graduation.jpg, caption: "Graduating with my master's degree from MIT (Cambridge, MA, 2020)" }
   - { src: /images/moments/2020-03-mit-hci-visit-days.jpg, caption: "MIT HCI visit days (Cambridge, MA, 2020)" }
-  - { src: /images/moments/2020-02-mit-european-club-organizers.jpg, caption: "With fellow MIT European Club organizers (Cambridge, MA, 2020)" }
+  - { src: /images/moments/2020-02-mit-european-club-organizers.jpg, caption: "Fellow MIT European Club organizers (Cambridge, MA, 2020)" }
+  # 2020-05-mit-masters-graduation.jpg is kept in the folder on purpose but not shown.
   # 2016-2019
   - { src: /images/moments/2019-10-uist-sv-cochairs.jpg, caption: "Student Volunteer Co-Chair at ACM UIST with Robert Kovacs (New Orleans, 2019)" }
   - { src: /images/moments/2019-09-uchicago-talk.jpg, caption: "Giving a talk at Pedro Lopes's Human-Computer Integration Lab at the University of Chicago (2019)" }
@@ -103,24 +103,24 @@ moments:
   - { src: /images/moments/2019-06-sidpac-where-research-went-wrong.jpg, caption: "Presenting “Where Research Went Wrong” at the Sidney-Pacific graduate residence (Cambridge, MA, 2019)" }
   - { src: /images/moments/2019-05-chi-foldtronics-birthday.jpg, caption: "A birthday surprise at our FoldTronics demo booth at ACM CHI (Glasgow, 2019)" }
   - { src: /images/moments/2018-10-uist-berlin-student-volunteers.jpg, caption: "UIST student volunteers (Berlin, 2018)" }
-  - { src: /images/moments/2018-10-hcie-lab-mates.jpg, caption: "With my lab mates in the MIT CSAIL HCI Engineering Group (Cambridge, MA, 2018)" }
+  - { src: /images/moments/2018-10-hcie-lab-mates.jpg, caption: "Lab mates in the MIT CSAIL HCI Engineering Group (Cambridge, MA, 2018)" }
   - { src: /images/moments/2018-09-hcie-brunch.jpg, caption: "MIT CSAIL HCI Engineering group brunch (2018)" }
   - { src: /images/moments/2018-08-mit-grad-orientation.jpg, caption: "New graduate student orientation at MIT (Cambridge, MA, 2018)" }
   - { src: /images/moments/2018-07-bogazici-commencement-speaker.jpg, caption: "Student speaker at Boğaziçi University commencement (2018)" }
   - { src: /images/moments/2018-06-bogazici-senior-design-award.jpg, caption: "Boğaziçi University senior design project award (2018)" }
   - { src: /images/moments/2017-10-uist-quebec-student-volunteers.jpg, caption: "UIST student volunteers (Quebec City, 2017)" }
-  - { src: /images/moments/2017-08-mit-csail-hcie-lab.jpg, caption: "With MIT CSAIL HCI Engineering Lab members (2017)" }
+  - { src: /images/moments/2017-08-mit-csail-hcie-lab.jpg, caption: "MIT CSAIL HCI Engineering Lab members (2017)" }
   - { src: /images/moments/2017-06-icra-best-medical-robotics-nomination.jpg, caption: "ICRA Best Medical Robotics Paper Award nomination (Singapore, 2017)" }
   - { src: /images/moments/2017-04-ucla-lemur-socal-robotics-symposium.jpg, caption: "UCLA LEMUR lab at the Southern California Robotics Symposium (2017)" }
   - { src: /images/moments/2016-07-mpi-is-stuttgart.jpg, caption: "Max Planck Institute for Intelligent Systems (Stuttgart, 2016)" }
   - { src: /images/moments/2016-05-ieee-exemplary-student-branch-regensburg.jpg, caption: "IEEE Exemplary Student Branch award, presented by IEEE President Barry L. Shoop (Regensburg, 2016)" }
-  - { src: /images/moments/2016-02-bogazici-ieee-student-branch-board.jpg, caption: "With fellow board members of the Boğaziçi University IEEE Student Branch (Istanbul, 2016)" }
+  - { src: /images/moments/2016-02-bogazici-ieee-student-branch-board.jpg, caption: "Fellow board members of the Boğaziçi University IEEE Student Branch (Istanbul, 2016)" }
   # 2013-2015
   - { src: /images/moments/2015-07-ustzem-web-design-gifted-children.jpg, caption: "Teaching web design to gifted children at ÜSTZEM, Özyeğin University (Istanbul, 2015)" }
-  - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's annual “İcat Çıkar” innovation competition with my friends Defne Ege Ozan and Ecem Alantug (Istanbul, 2015)" }
-  - { src: /images/moments/2015-03-cgi-university-bill-clinton.jpg, caption: "With Bill Clinton at the Clinton Global Initiative University (Miami, 2015)" }
+  - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's annual “İcat Çıkar” innovation competition with dear friends Defne Ege Ozan and Ecem Alantug (Istanbul, 2015)" }
+  - { src: /images/moments/2015-03-cgi-university-bill-clinton.jpg, caption: "Meeting Bill Clinton at the Clinton Global Initiative University (Miami, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-hurriyet.jpg, caption: "Our BOUNav project at the Clinton Global Initiative University, featured in Hürriyet (2015)", position: "50% 0%" }
-  - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with my friend Ozgur Can Eren (Istanbul, 2014)" }
+  - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with my dear friend Ozgur Can Eren (Istanbul, 2014)" }
   # 2014-07-cnn-turk-studio.jpg is kept in the folder on purpose but not shown.
   - { src: /images/moments/2014-05-kisa-kes-short-film-third-place.jpg, caption: "Third place in the Kısa Kes short film competition at Bahçeşehir University (Istanbul, 2014)" }
   - { src: /images/moments/2013-06-tsa-webmaster-first-place-orlando.jpg, caption: "First place in Webmaster at the National TSA Conference (Orlando, 2013)" }
