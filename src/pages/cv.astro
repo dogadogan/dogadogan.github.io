@@ -27,7 +27,7 @@ const contactLinks = profile.links.filter((l: any) => ['Google Scholar', 'Linked
       * { box-sizing: border-box; }
       html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       body { margin: 0; font-family: 'Schibsted Grotesk Variable', 'Helvetica Neue', Arial, sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.42; background: #fff; }
-      main { max-width: 178mm; margin: 0 auto; padding: 12mm 0; }
+      main { max-width: calc(178mm + 48px); margin: 0 auto; padding: 12mm 24px; }
       @media print { main { padding: 0; } .screen-only { display: none !important; } }
       a { color: inherit; text-decoration: none; }
       a:hover { text-decoration: underline; }
@@ -56,13 +56,21 @@ const contactLinks = profile.links.filter((l: any) => ['Google Scholar', 'Linked
       .cols { columns: 2; column-gap: 8mm; }
       .cols > * { break-inside: avoid; }
       .toolbar { position: sticky; top: 0; display: flex; gap: 8px; justify-content: flex-end; padding: 8px 0; background: #fff; }
-      .toolbar a { border: 1px solid var(--rule); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 500; }
+      .toolbar a { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--rule); border-radius: 999px; padding: 4px 12px 4px 10px; font-size: 13px; font-weight: 500; }
+      .toolbar svg { flex: none; }
+      @media screen and (max-width: 640px) {
+        main { padding: 4mm 20px 12mm; }
+        header { grid-template-columns: 1fr; gap: 3mm; }
+        h1 { white-space: normal; }
+        .contact { text-align: left; }
+        .cols { columns: 1; }
+      }
     </style>
   </head>
   <body>
     <main>
       <nav class="toolbar screen-only" aria-label="CV actions">
-        <a href="/Mustafa-Doga-Dogan-CV.pdf">Download PDF</a>
+        <a href="/Mustafa-Doga-Dogan-CV.pdf"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download PDF</a>
       </nav>
 
       <header>
