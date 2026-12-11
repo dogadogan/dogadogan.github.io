@@ -193,7 +193,9 @@ function initFilters() {
         if (state[k]) url.searchParams.set(k, state[k]);
         else url.searchParams.delete(k);
       }
-      history.replaceState(null, '', url);
+      // Each new filter is its own history entry, so the browser's Back button steps
+      // back through filters instead of leaving the site.
+      if (url.href !== location.href) history.pushState(null, '', url);
     }
   }
 
@@ -318,10 +320,14 @@ function initFilters() {
     });
   }
 
-  // initial state from URL
-  const params = new URLSearchParams(location.search);
-  state.topic = params.get('topic') ?? '';
-  state.vision = params.get('vision') ?? '';
-  state.theme = state.vision ? '' : params.get('theme') ?? '';
-  apply(false);
+  // State from the URL: on load, and again when Back/Forward moves between filters.
+  function readUrl() {
+    const params = new URLSearchParams(location.search);
+    state.topic = params.get('topic') ?? '';
+    state.vision = params.get('vision') ?? '';
+    state.theme = state.vision ? '' : params.get('theme') ?? '';
+    apply(false);
+  }
+  addEventListener('popstate', readUrl);
+  readUrl();
 }
