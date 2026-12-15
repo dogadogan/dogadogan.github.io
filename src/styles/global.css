@@ -95,7 +95,8 @@ html.js .topbar.show-name ~ main .hero-name { opacity: 0.25; }
   font-size: 0.92rem;
   letter-spacing: 0;
   color: var(--ink-2);
-  font-weight: 600;
+  font-weight: 400;  /* lightest weight Schibsted Grotesk ships */
+  font-style: italic;
   margin: 0 0 0.6rem;
 }
 
