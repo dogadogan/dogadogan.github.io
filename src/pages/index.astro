@@ -28,7 +28,7 @@ const person = {
   url: profile.siteUrl,
   description: plain(profile.summary),
   knowsAbout: profile.knowsAbout,
-  sameAs: profile.links.filter((l: any) => l.label !== 'PhD thesis').map((l: any) => l.url),
+  sameAs: profile.links.filter((l: any) => !l.label.startsWith('PhD thesis')).map((l: any) => l.url),
 };
 const list = {
   '@context': 'https://schema.org',
