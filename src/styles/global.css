@@ -92,10 +92,10 @@ html.js .topbar.show-name ~ main .hero-name { opacity: 0.25; }
 .section-label.talks-sub { margin-top: 2rem; }
 .section-note { margin: -0.75rem 0 1rem; font-size: 0.85rem; color: var(--ink-3); }
 .section-label {
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--ink-3);
-  font-weight: 500;
+  font-size: 0.92rem;
+  letter-spacing: 0;
+  color: var(--ink-2);
+  font-weight: 600;
   margin: 0 0 0.6rem;
 }
 
