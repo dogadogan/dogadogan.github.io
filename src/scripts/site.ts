@@ -24,17 +24,48 @@ function afterScroll(cb: () => void, maxMs = 3000, early?: () => boolean) {
 }
 
 // ---------- 1. Click-to-play YouTube ----------
+// Warm up the connections to YouTube as soon as the visitor shows intent (hover, focus,
+// touch), so the player starts sooner on click. Nothing contacts YouTube before that.
+let ytWarmed = false;
+function warmYouTube(e: Event) {
+  if (ytWarmed || !(e.target as Element).closest?.('a.yt')) return;
+  ytWarmed = true;
+  // Same hosts as Paul Irish's lite-youtube-embed. No crossorigin: the iframe page is a plain navigation.
+  for (const origin of ['https://www.youtube-nocookie.com', 'https://www.google.com', 'https://googleads.g.doubleclick.net', 'https://static.doubleclick.net']) {
+    const link = document.createElement('link');
+    link.rel = 'preconnect';
+    link.href = origin;
+    document.head.append(link);
+  }
+}
+for (const type of ['pointerover', 'focusin', 'touchstart']) document.addEventListener(type, warmYouTube, { passive: true });
+
+// On click, keep the thumbnail up with a spinner while the player loads underneath,
+// then fade the player in.
 document.addEventListener('click', (e) => {
   const a = (e.target as Element).closest<HTMLAnchorElement>('a.yt');
   if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
   e.preventDefault();
+  if (a.classList.contains('is-loading')) return;
+  a.classList.add('is-loading');
+  a.setAttribute('aria-busy', 'true');
   const iframe = document.createElement('iframe');
+  iframe.className = 'yt-frame';
   iframe.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0`;
   iframe.title = a.dataset.title ? `Video: ${a.dataset.title}` : 'YouTube video';
   iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
   iframe.allowFullscreen = true;
-  a.replaceWith(iframe);
-  iframe.focus();
+  let shown = false;
+  const show = () => {
+    if (shown) return;
+    shown = true;
+    iframe.classList.add('is-ready');
+    setTimeout(() => a.remove(), 300);
+    iframe.focus();
+  };
+  iframe.addEventListener('load', show);
+  setTimeout(show, 10000); // never leave the spinner up forever
+  a.after(iframe);
 });
 
 // ---------- 1b. Header name reveal (home page) ----------

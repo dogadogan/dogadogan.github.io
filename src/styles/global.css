@@ -434,6 +434,18 @@ a:hover .inline-logo, a:focus-visible .inline-logo { filter: none; }
   transition: transform 0.2s ease, background 0.2s ease;
 }
 .yt:hover .yt-play, .yt:focus-visible .yt-play { background: #c4302b; transform: scale(1.06); }
+.yt.is-loading { cursor: progress; }
+.yt.is-loading img { filter: brightness(0.8); transition: filter 0.2s; }
+.yt.is-loading .yt-play { background: rgba(20, 24, 32, 0.72); transform: none; }
+.yt.is-loading .yt-play svg { display: none; }
+.yt.is-loading .yt-play::after {
+  content: ''; width: 1.15rem; height: 1.15rem; border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35); border-top-color: #fff;
+  animation: yt-spin 0.8s linear infinite;
+}
+@keyframes yt-spin { to { transform: rotate(360deg); } }
+.media iframe.yt-frame { position: absolute; inset: 0; opacity: 0; transition: opacity 0.3s ease; }
+.media iframe.yt-frame.is-ready { opacity: 1; }
 
 .entry-body { min-width: 0; }
 .entry-venue { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.9rem; margin: 0 0 0.35rem; color: var(--ink-2); font-weight: 500; }
