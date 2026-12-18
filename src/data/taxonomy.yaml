@@ -75,7 +75,7 @@ themes:
         label: Structural markers
         svgGroup: marker_structural
         description: Hide data in fabrication artifacts and joints.
-        items: ["G-ID|CHI '20", "StructCode|SCF '23"]
+        items: ["G-ID|CHI '20", "StructCode|SCF '23", "PrintIO|CHI '27"]
       - id: interior
         label: Interior markers
         svgGroup: marker_interior
@@ -100,6 +100,7 @@ svgLinks:
   SpecTrack: spectrack
   G-ID: g-id
   StructCode: structcode
+  PrintIO: printio
   InfraredTags: infraredtags
   BrightMarker: brightmarker
   InvisIto: invisito
