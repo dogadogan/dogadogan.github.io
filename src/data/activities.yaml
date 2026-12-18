@@ -115,7 +115,7 @@ moments:
   - { src: /images/moments/2017-04-ucla-lemur-socal-robotics-symposium.jpg, caption: "UCLA LEMUR lab at the Southern California Robotics Symposium (2017)" }
   - { src: /images/moments/2016-07-mpi-is-stuttgart.jpg, caption: "Max Planck Institute for Intelligent Systems (Stuttgart, 2016)" }
   - { src: /images/moments/2016-05-ieee-exemplary-student-branch-regensburg.jpg, caption: "IEEE Exemplary Student Branch award, presented by IEEE President Barry L. Shoop (Regensburg, 2016)" }
-  - { src: /images/moments/2016-02-bogazici-ieee-student-branch-board.jpg, caption: "Fellow board members of the Boğaziçi University IEEE Student Branch (Istanbul, 2016)" }
+  - { src: /images/moments/2016-02-bogazici-ieee-student-branch-board.jpg, caption: "Fellow board members of the Boğaziçi University IEEE Student Branch (Istanbul, 2016)", url: "https://www.youtube.com/watch?v=iJX2VhJGAAw" }
   # 2013-2015
   - { src: /images/moments/2015-07-ustzem-web-design-gifted-children.jpg, caption: "Teaching web design to gifted children at ÜSTZEM, Özyeğin University (Istanbul, 2015)" }
   - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's annual “İcat Çıkar” innovation competition with dear friends Defne Ege Ozan and Ecem Alantug (Istanbul, 2015)", url: "https://www.youtube.com/watch?v=abtt-LS50tc" }
