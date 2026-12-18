@@ -225,7 +225,14 @@ const list = {
           <figure>
             {m.url ? (
               <a class="moment-link" href={m.url} target="_blank" rel="noopener">
-                <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" style={m.position ? `object-position: ${m.position}` : undefined} />
+                <span class="moment-img">
+                  <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" style={m.position ? `object-position: ${m.position}` : undefined} />
+                  <span class="moment-badge" aria-hidden="true">
+                    {/youtu\.?be/.test(m.url)
+                      ? <svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" /></svg>
+                      : <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8" /></svg>}
+                  </span>
+                </span>
                 <figcaption>{m.caption}</figcaption>
               </a>
             ) : (

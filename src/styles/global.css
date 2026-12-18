@@ -515,9 +515,13 @@ a:hover .inline-logo, a:focus-visible .inline-logo { filter: none; }
 .moments-strip figure { margin: 0; }
 .moments-strip img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
 .moment-link { display: block; color: inherit; text-decoration: none; }
+.moment-img { position: relative; display: block; }
 .moment-link img { transition: opacity 0.15s; }
-.moment-link:hover img { opacity: 0.88; }
-.moment-link:hover figcaption { color: var(--ink-2); text-decoration: underline; text-underline-offset: 2px; }
+.moment-link:hover img { opacity: 0.9; }
+.moment-badge { position: absolute; right: 0.5rem; bottom: 0.5rem; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%; background: rgba(20, 24, 33, 0.72); color: #fff; transition: background 0.15s, transform 0.15s; }
+.moment-link:hover .moment-badge { background: rgba(20, 24, 33, 0.9); transform: scale(1.08); }
+.moment-link figcaption { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.moment-link:hover figcaption { color: var(--ink-2); text-decoration-color: currentColor; }
 .moments-strip figcaption { font-size: 0.8rem; color: var(--ink-3); margin-top: 0.45rem; line-height: 1.4; }
 
 /* ---------- Detail page ---------- */
