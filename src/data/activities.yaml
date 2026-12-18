@@ -75,7 +75,7 @@ moments:
   - { src: /images/moments/2026-11-sigchi-futures-summit.jpg, caption: "Representing ACM SCF at the ACM SIGCHI Futures Summit (2026)" }
   - { src: /images/moments/2026-05-birthday-san-jose.jpg, caption: "Celebrating my 31st birthday with Adobe Research colleagues (San Jose, CA, May 2026)" }
   - { src: /images/moments/2026-04-ux-basel-meetup.jpg, caption: "Talk on HCI/UX projects through academic and industry perspectives at the UX Switzerland Meetup (Basel, 2026)" }
-  - { src: /images/moments/2026-03-adobe-sneaks-demo.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)" }
+  - { src: /images/moments/2026-03-adobe-sneaks-demo.jpg, caption: "Presenting Project Face Off on stage at Adobe Summit Sneaks (Las Vegas, 2026)", url: "https://www.youtube.com/watch?v=0MA5ouSlqiY" }
   - { src: /images/moments/2026-03-adobe-sneaks-best-sneak-award.jpg, caption: "Celebrating Project Face Off's Best Sneak Award with Shantanu Narayen and Anil Chakravarthy at Adobe Summit 2026 (Las Vegas)" }
   - { src: /images/moments/2026-03-alpchi-ascona.jpg, caption: "Keynote at the “Crossing Lenses” workshop at the AlpCHI conference, sponsored by Adobe (Ascona, 2026)" }
   # 2025
@@ -123,5 +123,5 @@ moments:
   - { src: /images/moments/2015-03-cgi-university-hurriyet.jpg, caption: "Our BOUNav project at the Clinton Global Initiative University, featured in Hürriyet (2015)", position: "50% 0%" }
   - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with dear friend Ozgur Can Eren (Istanbul, 2014)", url: "https://www.cnnturk.com/tv-cnn-turk/programlar/egitim-ve-basari/egitim-ve-basari-celil-vardar-ozgurcan-eren-doga-dogan-dr-bahar-akinguc-gunver" }
   # 2014-07-cnn-turk-studio.jpg is kept in the folder on purpose but not shown.
-  - { src: /images/moments/2014-05-kisa-kes-short-film-third-place.jpg, caption: "Third place in the Kısa Kes short film competition at Bahçeşehir University (Istanbul, 2014)", url: "https://www.youtube.com/watch?v=5NQn29v47Nc" }
+  - { src: /images/moments/2014-05-kisa-kes-short-film-third-place.jpg, caption: "Third place in the Kısa Kes short film competition at Bahçeşehir University with our film “Malfunctioning Goods” (Istanbul, 2014)", url: "https://www.youtube.com/watch?v=5NQn29v47Nc" }
   - { src: /images/moments/2013-06-tsa-webmaster-first-place-orlando.jpg, caption: "First place in the Webmaster contest at the National TSA Conference (Orlando, 2013)" }
