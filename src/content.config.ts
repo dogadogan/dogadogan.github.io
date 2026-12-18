@@ -34,6 +34,7 @@ const projects = defineCollection({
     affiliation: z.string().optional(),
     youtube: z.string().length(11).optional().describe('YouTube video id (11 characters)'),
     image: z.string().optional().describe('Path under /public, used when there is no YouTube video'),
+    imageFit: z.enum(['cover', 'contain']).default('cover').describe('contain: show a wide figure whole on white instead of cropping it'),
     links: z.array(link).default([]),
     press: z.array(z.object({ name: z.string(), url: z.string() })).default([]),
     draft: z.boolean().default(false),

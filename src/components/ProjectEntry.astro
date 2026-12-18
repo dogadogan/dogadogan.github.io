@@ -9,7 +9,8 @@ interface Props {
 const { project } = Astro.props;
 const d = project.data;
 const { Content } = await render(project);
-const subtitle = d.title.startsWith(d.short + ':') ? d.title.slice(d.short.length + 1).trim() : d.title === d.short ? '' : d.title;
+// The subtitle is the title minus the short name ("PrintIO: One-step ..." or "Who Shaped What? Understanding ...").
+const subtitle = d.title === d.short ? '' : d.title.startsWith(d.short + ':') ? d.title.slice(d.short.length + 1).trim() : d.title.startsWith(d.short + ' ') ? d.title.slice(d.short.length).trim() : d.title;
 // Outright wins get a trophy; honorable mentions, nominations and finalists get a ribbon.
 const isWin = Boolean(d.award) && !/honorable mention|nomination|finalist/i.test(d.award!);
 const sortedLinks = [...d.links].sort((a, b) => (/^paper|^pdf/i.test(b.label) ? 1 : 0) - (/^paper|^pdf/i.test(a.label) ? 1 : 0));
@@ -20,7 +21,7 @@ const sortedLinks = [...d.links].sort((a, b) => (/^paper|^pdf/i.test(b.label) ? 
   data-tags={d.tags.join(' ')}
   data-vision={d.vision.join(' ')}
 >
-  <Media youtube={d.youtube} image={d.image} title={d.short} />
+  <Media youtube={d.youtube} image={d.image} fit={d.imageFit} title={d.short} />
   <div class="entry-body">
     <p class="entry-venue mono">
       {d.venueUrl ? <a href={d.venueUrl} title={d.venue}>{d.venueShort}</a> : <span title={d.venue}>{d.venueShort}</span>}

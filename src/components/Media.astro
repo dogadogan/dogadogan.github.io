@@ -8,8 +8,9 @@ interface Props {
   title: string;
   eager?: boolean;
   size?: 'card' | 'large';
+  fit?: 'cover' | 'contain';
 }
-const { youtube, image, title, eager = false, size = 'card' } = Astro.props;
+const { youtube, image, title, eager = false, size = 'card', fit = 'cover' } = Astro.props;
 const loading = eager ? 'eager' : 'lazy';
 ---
 {youtube ? (
@@ -35,7 +36,7 @@ const loading = eager ? 'eager' : 'lazy';
     </a>
   </div>
 ) : image ? (
-  <div class={`media media-${size}`}>
+  <div class={`media media-${size}${fit === 'contain' ? ' media-contain' : ''}`}>
     <img src={image} alt={`Teaser figure for ${title}`} width="480" height="270" loading={loading} decoding="async" />
   </div>
 ) : (

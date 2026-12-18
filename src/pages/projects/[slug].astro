@@ -64,7 +64,7 @@ const jsonLd = {
     </p>
     {d.authorNote && <p class="note">* {d.authorNote}</p>}
     {d.affiliation && <p class="note">{d.affiliation}</p>}
-    <Media youtube={d.youtube} image={d.image} title={d.short} size="large" eager />
+    <Media youtube={d.youtube} image={d.image} fit={d.imageFit} title={d.short} size="large" eager />
     {d.links.length > 0 && (
       <ul class="entry-links detail-links">
         {d.links.map((l) => <li><a href={l.url}><Fragment set:html={linkIcon(l.label)} />{linkLabel(l.label)}</a></li>)}

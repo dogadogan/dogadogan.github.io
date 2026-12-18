@@ -223,8 +223,17 @@ const list = {
       {activities.moments.map((m: any) => (
         <li>
           <figure>
-            <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" style={m.position ? `object-position: ${m.position}` : undefined} />
-            <figcaption>{m.caption}</figcaption>
+            {m.url ? (
+              <a class="moment-link" href={m.url} target="_blank" rel="noopener">
+                <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" style={m.position ? `object-position: ${m.position}` : undefined} />
+                <figcaption>{m.caption}</figcaption>
+              </a>
+            ) : (
+              <>
+                <img src={m.src} alt={m.caption} width="768" height="600" loading="lazy" decoding="async" style={m.position ? `object-position: ${m.position}` : undefined} />
+                <figcaption>{m.caption}</figcaption>
+              </>
+            )}
           </figure>
         </li>
       ))}

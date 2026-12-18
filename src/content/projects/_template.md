@@ -16,6 +16,7 @@ vision: [ai-ar]                              # optional: agentic, synthetic, ai-
 award: Best Paper Award                      # optional
 youtube: dQw4w9WgXcQ                         # optional: 11-character YouTube id; otherwise set `image`
 # image: /images/projects/fullname.jpg       # optional: put the file in public/images/projects/
+# imageFit: contain                          # optional: show a wide figure whole instead of cropping it to 16:9
 links:
   - { label: paper, url: https://arxiv.org/abs/0000.00000 }
   - { label: project page, url: https://example.github.io/ }

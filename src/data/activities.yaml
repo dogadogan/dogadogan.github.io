@@ -67,6 +67,7 @@ stageTalks:
 
 moments:
   # Newest first. File names start with YYYY-MM so the folder sorts by date.
+  # Optional `url` makes the photo a link (opens in a new tab); optional `position` sets the crop.
   # 2026
   - { src: /images/moments/2026-12-scf-opening-tokyo.jpg, caption: "Opening the 11th ACM Symposium on Computational Fabrication (SCF), the first held in Asia, as General Co-Chair (Tokyo, 2026)" }
   - { src: /images/moments/2026-12-scf-chairs-stage.jpg, caption: "SCF General Co-Chairs Koya Narumi, Yuki Koyama and me, joined by Takeo Igarashi, our local and super chair (Tokyo, 2026)" }
@@ -120,7 +121,7 @@ moments:
   - { src: /images/moments/2015-05-teb-icat-cikar-first-place.jpg, caption: "First place in TEB's annual “İcat Çıkar” innovation competition with dear friends Defne Ege Ozan and Ecem Alantug (Istanbul, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-bill-clinton.jpg, caption: "Day of Action with Bill Clinton at the Clinton Global Initiative University (Miami, 2015)" }
   - { src: /images/moments/2015-03-cgi-university-hurriyet.jpg, caption: "Our BOUNav project at the Clinton Global Initiative University, featured in Hürriyet (2015)", position: "50% 0%" }
-  - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with my dear friend Ozgur Can Eren (Istanbul, 2014)" }
+  - { src: /images/moments/2014-07-cnn-turk-live.jpg, caption: "Live on CNN Türk after placing first in Turkey's university entrance exam (LYS), with my dear friend Ozgur Can Eren (Istanbul, 2014)", url: "https://www.cnnturk.com/tv-cnn-turk/programlar/egitim-ve-basari/egitim-ve-basari-celil-vardar-ozgurcan-eren-doga-dogan-dr-bahar-akinguc-gunver" }
   # 2014-07-cnn-turk-studio.jpg is kept in the folder on purpose but not shown.
   - { src: /images/moments/2014-05-kisa-kes-short-film-third-place.jpg, caption: "Third place in the Kısa Kes short film competition at Bahçeşehir University (Istanbul, 2014)" }
   - { src: /images/moments/2013-06-tsa-webmaster-first-place-orlando.jpg, caption: "First place in Webmaster at the National TSA Conference (Orlando, 2013)" }
